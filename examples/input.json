@@ -1,0 +1,15 @@
+{
+  "reviewers": [
+    "r1",
+    "r2"
+  ],
+  "items": [
+    "a"
+  ],
+  "submitted": [
+    [
+      "r1",
+      "a"
+    ]
+  ]
+}
